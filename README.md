@@ -1,16 +1,33 @@
-## Hi there 👋
+I'm Hein Htet Naing 👋
 
-<!--
-**Hein-Htet-Naing/Hein-Htet-Naing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Software Developer | Computing Student
 
-Here are some ideas to get you started:
+I'm a final-year Computing student interested in full-stack web development and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical applications and exploring different technologies.
+
+💻 Tech Stack
+
+Languages: PHP, JavaScript, TypeScript, Kotlin
+
+Frontend: React.js, Next.js, HTML, CSS, Tailwind CSS
+
+Backend: Express.js, REST APIs
+
+Databases: MySQL, PostgreSQL, SQLite, Firebase Firestore
+
+Tools: Git, GitHub, Vercel, Android Studio
+
+🚀 Featured Projects
+
+Job Portal System – Full-stack recruitment platform with role-based access and subscription management.
+
+Event Management App – Native Android and Hybrid applications with Firebase integration.
+
+Expense Tracker – Personal finance management application.
+
+📫 Contact
+
+GitHub: https://github.com/Hein-Htet-Naing
+
+Email: your-email@example.com
