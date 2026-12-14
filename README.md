@@ -30,4 +30,4 @@ Expense Tracker – Personal finance management application.
 
 GitHub: https://github.com/Hein-Htet-Naing
 
-Email: your-email@example.com
+Email: heinhtetb45@gmail.com
